@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trainer Details</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f2f6fc;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.phone{
+    width:360px;
+    height:700px;
+    background:white;
+    border-radius:25px;
+    overflow:hidden;
+    box-shadow:0 0 20px rgba(0,0,0,0.2);
+}
+
+.header{
+    background:linear-gradient(135deg,#2196F3,#00BCD4);
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+.header h2{
+    font-size:28px;
+}
+
+.profile{
+    text-align:center;
+    padding:20px;
+}
+
+.profile img{
+    width:130px;
+    height:130px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid #2196F3;
+}
+
+.profile h2{
+    margin-top:15px;
+}
+
+.profile p{
+    color:gray;
+    margin-top:5px;
+}
+
+.rating{
+    color:orange;
+    font-size:18px;
+    margin-top:10px;
+}
+
+.details{
+    padding:20px;
+}
+
+.details h3{
+    color:#2196F3;
+    margin-bottom:10px;
+}
+
+.details p{
+    margin-bottom:10px;
+    color:#555;
+    line-height:1.6;
+}
+
+.info{
+    background:#f8f9fa;
+    padding:15px;
+    border-radius:10px;
+    margin-top:15px;
+}
+
+.info p{
+    margin:8px 0;
+}
+
+button{
+    width:90%;
+    margin:20px auto;
+    display:block;
+    padding:15px;
+    background:#2196F3;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1976D2;
+}
+</style>
+
+</head>
+<body>
+
+<div class="phone">
+
+<div class="header">
+<h2>Trainer Details</h2>
+</div>
+
+<div class="profile">
+
+<img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?w=300" alt="Trainer">
+
+<h2>John Smith</h2>
+
+<p>Certified Fitness Trainer</p>
+
+<div class="rating">
+⭐⭐⭐⭐⭐ 4.9
+</div>
+
+</div>
+
+<div class="details">
+
+<h3>About</h3>
+
+<p>
+John Smith is a certified fitness trainer with over 8 years of experience.
+He specializes in weight loss, muscle building, strength training, and
+personal fitness coaching.
+</p>
+
+<div class="info">
+<p><strong>Experience:</strong> 8 Years</p>
+<p><strong>Specialization:</strong> Weight Loss & Strength Training</p>
+<p><strong>Session Fee:</strong> ₹500 / Session</p>
+<p><strong>Available:</strong> Mon - Sat</p>
+</div>
+
+</div>
+
+<button onclick="window.location.href='booking.html'">
+Book Appointment
+</button>
+
+</div>
+
+</body>
+</html>

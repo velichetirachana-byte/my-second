@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book Appointment</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f2f6fc;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.phone{
+    width:360px;
+    height:700px;
+    background:#fff;
+    border-radius:25px;
+    overflow:hidden;
+    box-shadow:0 0 20px rgba(0,0,0,.2);
+}
+
+.header{
+    background:linear-gradient(135deg,#2196F3,#00BCD4);
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.container{
+    padding:20px;
+}
+
+h3{
+    margin:15px 0 10px;
+    color:#2196F3;
+}
+
+input[type="date"]{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:10px;
+    font-size:16px;
+}
+
+.time-slots{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:10px;
+    margin-top:10px;
+}
+
+.time{
+    padding:12px;
+    text-align:center;
+    border:2px solid #2196F3;
+    border-radius:10px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.time:hover{
+    background:#2196F3;
+    color:white;
+}
+
+.selected{
+    background:#2196F3;
+    color:white;
+}
+
+button{
+    width:100%;
+    padding:15px;
+    margin-top:30px;
+    background:#2196F3;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1976D2;
+}
+</style>
+</head>
+
+<body>
+
+<div class="phone">
+
+<div class="header">
+<h2>Book Appointment</h2>
+<p>Select Date & Time</p>
+</div>
+
+<div class="container">
+
+<h3>Select Date</h3>
+
+<input type="date">
+
+<h3>Select Time</h3>
+
+<div class="time-slots">
+<div class="time">08:00 AM</div>
+<div class="time">09:30 AM</div>
+<div class="time">11:00 AM</div>
+<div class="time">01:00 PM</div>
+<div class="time">03:00 PM</div>
+<div class="time">05:00 PM</div>
+</div>
+
+<button onclick="bookAppointment()">
+Confirm Appointment
+</button>
+
+</div>
+
+</div>
+
+<script>
+const times=document.querySelectorAll(".time");
+
+times.forEach(time=>{
+    time.addEventListener("click",()=>{
+        times.forEach(t=>t.classList.remove("selected"));
+        time.classList.add("selected");
+    });
+});
+
+function bookAppointment(){
+    alert("Appointment Booked Successfully!");
+    window.location.href="confirmation.html";
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flexfit Home</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f2f6fc;
+    display:flex;
+    justify-content:center;
+    padding:20px;
+}
+
+.phone{
+    width:360px;
+    min-height:700px;
+    background:#fff;
+    border-radius:25px;
+    overflow:hidden;
+    box-shadow:0 0 20px rgba(0,0,0,.2);
+}
+
+.header{
+    background:linear-gradient(135deg,#2196F3,#00BCD4);
+    color:white;
+    padding:25px;
+}
+
+.header h2{
+    margin-bottom:8px;
+}
+
+.search{
+    padding:20px;
+}
+
+.search input{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:10px;
+    font-size:16px;
+}
+
+.title{
+    padding:0 20px;
+    font-size:20px;
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+.trainer-card{
+    background:#f8f9fa;
+    margin:15px 20px;
+    padding:15px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 3px 10px rgba(0,0,0,.1);
+}
+
+.trainer-card img{
+    width:90px;
+    height:90px;
+    border-radius:50%;
+}
+
+.trainer-card h3{
+    margin-top:10px;
+}
+
+.trainer-card p{
+    color:gray;
+    margin:5px 0;
+}
+
+button{
+    background:#2196F3;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    margin-top:10px;
+}
+
+button:hover{
+    background:#1976D2;
+}
+
+.bottom-nav{
+    display:flex;
+    justify-content:space-around;
+    background:#2196F3;
+    color:white;
+    padding:15px;
+    position:sticky;
+    bottom:0;
+    margin-top:20px;
+}
+
+.bottom-nav div{
+    text-align:center;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="phone">
+
+<div class="header">
+<h2>Hello, Welcome 👋</h2>
+<p>Find Your Fitness Trainer</p>
+</div>
+
+<div class="search">
+<input type="text" placeholder="Search Trainer">
+</div>
+
+<div class="title">
+Popular Trainers
+</div>
+
+<div class="trainer-card">
+<img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?w=300" alt="Trainer">
+
+<h3>John Smith</h3>
+
+<p>Certified Fitness Trainer</p>
+
+<p>⭐ 4.9 | 8 Years Experience</p>
+
+<button onclick="window.location.href='trainer.html'">
+Book Now
+</button>
+</div>
+
+<div class="trainer-card">
+<img src="images.jpg" alt="Trainer">
+
+<h3>Emily Johnson</h3>
+
+<p>Yoga & Personal Trainer</p>
+
+<p>⭐ 4.8 | 6 Years Experience</p>
+
+<button onclick="window.location.href='trainer.html'">
+Book Now
+</button>
+</div>
+
+<div class="bottom-nav">
+<div>🏠<br>Home</div>
+<div>📅<br>Booking</div>
+<div>👤<br>Profile</div>
+</div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FitBook - Appointment</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f4f7fb;
+display:flex;
+justify-content:center;
+padding:20px;
+}
+
+.phone{
+width:360px;
+background:#fff;
+border-radius:25px;
+overflow:hidden;
+box-shadow:0 0 20px rgba(0,0,0,.2);
+}
+
+.header{
+background:#2196F3;
+color:white;
+padding:20px;
+text-align:center;
+font-size:24px;
+font-weight:bold;
+}
+
+.banner{
+padding:20px;
+text-align:center;
+}
+
+.banner img{
+width:120px;
+height:120px;
+border-radius:50%;
+object-fit:cover;
+}
+
+.banner h2{
+margin-top:10px;
+}
+
+.banner p{
+color:gray;
+}
+
+.section{
+padding:15px 20px;
+}
+
+h3{
+margin-bottom:10px;
+}
+
+.date-list,.time-list{
+display:flex;
+gap:10px;
+flex-wrap:wrap;
+}
+
+.box{
+padding:10px 15px;
+background:#eee;
+border-radius:10px;
+cursor:pointer;
+}
+
+.box:hover{
+background:#2196F3;
+color:white;
+}
+
+button{
+width:100%;
+padding:15px;
+background:#2196F3;
+color:white;
+border:none;
+border-radius:10px;
+font-size:18px;
+margin-top:20px;
+cursor:pointer;
+}
+
+button:hover{
+background:#1976D2;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="phone">
+
+<div class="header">
+FitBook
+</div>
+
+<div class="banner">
+<img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?w=300" alt="Trainer">
+
+<h2>John Fitness</h2>
+
+<p>Certified Fitness Trainer ⭐4.9</p>
+</div>
+
+<div class="section">
+
+<h3>Select Date</h3>
+
+<div class="date-list">
+
+<div class="box">1 Jul</div>
+
+<div class="box">2 Jul</div>
+
+<div class="box">3 Jul</div>
+
+<div class="box">4 Jul</div>
+
+</div>
+
+</div>
+
+<div class="section">
+
+<h3>Select Time</h3>
+
+<div class="time-list">
+
+<div class="box">8:00 AM</div>
+
+<div class="box">10:00 AM</div>
+
+<div class="box">2:00 PM</div>
+
+<div class="box">5:00 PM</div>
+
+</div>
+
+<button onclick="bookAppointment()">
+Book Appointment
+</button>
+
+</div>
+
+</div>
+
+<script>
+function bookAppointment(){
+alert("🎉 Appointment Booked Successfully!");
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flexfit Splash Screen</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:linear-gradient(135deg,#2196F3,#00BCD4);
+}
+
+.phone{
+    width:360px;
+    height:700px;
+    background:linear-gradient(135deg,#2196F3,#00BCD4);
+    border-radius:25px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-align:center;
+}
+
+.logo{
+    width:120px;
+    height:120px;
+    background:white;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+h1{
+    font-size:36px;
+    margin-bottom:10px;
+}
+
+p{
+    font-size:18px;
+    opacity:0.9;
+    margin-bottom:40px;
+}
+
+button{
+    padding:15px 40px;
+    font-size:18px;
+    border:none;
+    border-radius:30px;
+    background:white;
+    color:#2196F3;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+button:hover{
+    background:#f0f0f0;
+}
+</style>
+</head>
+
+<body>
+
+<div class="phone">
+
+<div class="logo">
+🏋️
+</div>
+
+<h1>Flexfit</h1>
+
+<p>Book Your Fitness Trainer Anytime</p>
+
+<button onclick="startApp()">Get Started</button>
+
+</div>
+
+<script>
+function startApp(){
+    window.location.href="login.html";
+}
+</script>
+
+</body>
+</html>
